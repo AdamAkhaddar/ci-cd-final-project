@@ -67,9 +67,9 @@ spec:
       type: string
       default: "."
     - name: args
-      description: The arguments to pass to the flake8 CLI.
-      type: array
-      default: []
+      description: The arguments to pass to the flake8 CLI
+      type: string
+      default: "--count --select=E9,F63,F7,F82 --show-source --statistics"
   steps:
     - name: flake8
       image: $(params.image)
